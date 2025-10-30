@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+/* =========================
+   Root Theme Variables
+   ========================= */
+:root {
+  --background: var(--color-Base-100);
+  --foreground: var(--color-Base-600);
+  --site-header-z-index: 100;
+  --internal-color-subtle-stroke: var(--color-white-500);
+}
+
+/* =========================
+   Base Layer
+   ========================= */
+@layer base {
+  body {
+    font-family: var(--font-gilroy), sans-serif;
+  }
+}
+
+/* =========================
+   Inline Theme Tokens
+   ========================= */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+}
+
+/* =========================
+   Dark Mode Overrides
+   ========================= */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: var(--color-Base-600);
+    --foreground: var(--color-Base-100);
+  }
+}
+
+/* =========================
+   Global Styles
+   ========================= */
+body {
+  font-family: var(--font-inter), sans-serif;
+  background: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================
+   Color Theme Tokens
+   ========================= */
+@theme {
+  /* ===== Blue Shades ===== */
+  --color-Blue-600: #256dfd;
+  --color-Blue-500: #3b83f3;
+  --color-Blue-400: #79a5f6;
+  --color-Blue-300: #b3c9fa;
+  --color-Blue-200: #d9e5fc;
+  --color-Blue-100: #f5f9fe;
+
+  /* ===== Dark Shades ===== */
+  --color-Dark-600: #232529;
+  --color-Dark-500: #484f58;
+  --color-Dark-400: #9ca1aa;
+  --color-Dark-300: #b2b8c6;
+  --color-Dark-200: #d3d5d9;
+  --color-Dark-100: #f4f5f6;
+
+  /* ===== Base Palette ===== */
+  --color-Base-600: #1d1e20;
+  --color-Base-500: #31373d;
+  --color-Base-400: #555e67;
+  --color-Base-300: #9098a0;
+  --color-Base-200: #edeff0;
+  --color-Base-100: #ffffff;
+}
+
+@theme {
+  /* =========================================
+     🌐 Global Custom Variables for Header
+     ========================================= */
+  --site-header-z-index: 50;
+  --site-header-banner-visible-height: 40px;
+  --color-banner-background: var(--color-Dark-600);
+
+  /* Header background & text colors */
+  --color-primary-background: var(--color-Base-100);
+  --color-primary-foreground: var(--color-Dark-600);
+
+  /* For subtle borders and tertiary hover */
+  --color-subtle-stroke: var(--color-Dark-200);
+  --color-tertiary-foreground: var(--color-Dark-400);
+}
+
+.debug {
+  border: 1px solid red;
+}
+
+.mask-corners {
+  mask-image: radial-gradient(circle at center, white 80%, transparent 100%);
+  -webkit-mask-image: radial-gradient(
+    circle at center,
+    white 80%,
+    transparent 100%
+  );
+}
+
+.text-caption-foreground {
+  color: #2e3238;
+}
