@@ -22,7 +22,7 @@ const FeatureMain = () => {
     },
     {
       title: "Chrome extension",
-      description: "Stay lean with Attio's lightweight browser extension.",
+      description: "Stay lean with zara's lightweight browser extension.",
       imageRef: ChromeExtensionIcon,
     },
     {
@@ -43,12 +43,21 @@ const FeatureMain = () => {
   ];
 
   return (
-    <section className=" px-20 pb-20 bg-primary-foreground ">
-      <DynamicHeading
-        heading1="And so"
-        heading2="much more..."
-        description="Your customers are always connected.  Why should your CRM be any different?"
-      />
+    <section className=" px-20 pb-20 bg-primary-foreground dark:bg-primary-background ">
+      <div className="pt-20 ">
+        <div className="flex gap-x-5 items-start ">
+          <div>
+            <h2 className=" h-full text-3xl font-bold tracking-tight first:mt-0">
+              <span className="text-Base-400  ">And so</span>{" "}
+              <span className="text-Base-100  ">much more...</span>
+            </h2>
+            <p className="leading-7 [&:not(:first-child)]:mt-6 max-w-sm text-sm text-Base-200   ">
+              Your customers are always connected. Why should your CRM be any
+              different?
+            </p>
+          </div>
+        </div>
+      </div>
       <div className="grid grid-cols-3 mt-16 gap-x-4 gap-y-8 mb-20">
         {moreFeaturesData.map((data, index) => (
           <div key={index}>

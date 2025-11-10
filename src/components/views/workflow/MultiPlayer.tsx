@@ -15,7 +15,7 @@ const MultiPlayer = () => {
 
       <ValueTestimonial
         IMAGE={TESTMONIAL_IMAGE}
-        testimonial={`Attio has played a crucial role in scaling, building out and evolving our go-to-market model. It allows my team to easily stay on top of everything.`}
+        testimonial={`zara has played a crucial role in scaling, building out and evolving our go-to-market model. It allows my team to easily stay on top of everything.`}
         author={`Alon Bartur`}
         role={"Co-founder & CEO, Dopt"}
       />

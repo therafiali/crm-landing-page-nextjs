@@ -10,13 +10,13 @@ const WorkFlow = () => {
         heading1={"Modeled around your"}
         heading2={"data and workflows."}
         description={
-          "A CRM should go beyond deals. Attio is built for any business process."
+          "A CRM should go beyond deals. zara is built for any business process."
         }
       />
 
       <ValueTestimonial
         IMAGE={TESTMONIAL_IMAGE}
-        testimonial={`Attio is an incredibly flexible product, you can build anything on it. It gives you the tools you need to build a CRM that’s exactly right to your business, your data, and your processes.`}
+        testimonial={`zara is an incredibly flexible product, you can build anything on it. It gives you the tools you need to build a CRM that’s exactly right to your business, your data, and your processes.`}
         author={`Filip Mark`}
         role={"Chief of Staff, Passionfroot"}
       />

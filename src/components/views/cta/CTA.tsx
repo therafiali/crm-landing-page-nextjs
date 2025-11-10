@@ -16,12 +16,12 @@ const CTA = () => {
           <span className="text-Base-300">security</span>
         </h2>
         <p className="leading-7 text-sm max-w-xs">
-          Attio is audited and certified by industry leading Third Party
+          zara is audited and certified by industry leading Third Party
           standards.
         </p>
         <div className="flex  items-center gap-x-5 mt-8 ">
           <Button
-            className="bg-primary-foreground text-white rounded-full mx-0"
+            className="bg-primary-foreground text-white  dark:text-black rounded-full mx-0"
             variant="default"
           >
             Start for free

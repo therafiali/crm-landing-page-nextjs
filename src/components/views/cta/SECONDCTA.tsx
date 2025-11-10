@@ -13,12 +13,12 @@ const SECONDCTA = () => {
           <span className="text-Base-100">dream CRM?</span>
         </h2>
         {/* <p className="leading-7 text-sm max-w-xs">
-          Attio is audited and certified by industry leading Third Party
+          zara is audited and certified by industry leading Third Party
           standards.
         </p> */}
         <div className="flex  items-center gap-x-5 mt-8 ">
           <Button
-            className="bg-Blue-500 text-white rounded-full mx-0"
+            className="bg-Blue-500 text-white  rounded-full mx-0"
             variant="default"
           >
             Start for free
@@ -35,7 +35,6 @@ const SECONDCTA = () => {
         <Image
           src={ICON1}
           alt={`icon`}
-          
           className=" aspect-auto  transition-transform duration-200"
         />
       </div>

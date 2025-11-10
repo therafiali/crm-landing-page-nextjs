@@ -18,7 +18,7 @@ const ProvenIcons = () => {
           alt={`icon-${index + 1}`}
           width={150}
           height={150}
-          className="rounded-lg hover:scale-105 transition-transform duration-200"
+          className="rounded-lg hover:scale-105 transition-transform duration-200 dark:bg-white"
         />
       ))}
     </section>

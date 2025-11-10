@@ -16,13 +16,13 @@ const ValueTestimonial = ({
     <div className="mt-8 max-w-md mx-auto  flex flex-col justify-center items-center">
       <Image src={IMAGE} alt="TESTMONIAL_IMAGE" className="" />
       <div>
-        <blockquote className="mt-6 border-l-2 pl-6 ">
+        <blockquote className="mt-6 border-l-2 pl-6  dark:text-white ">
           &quot;{testimonial}&quot;
         </blockquote>
       </div>
       <div className="mt-8">
-        <p className="text-sm text-center font-medium   ">{author}</p>
-        <p className="text-xs text-center ">{role}</p>
+        <p className="text-sm text-center font-medium dark:text-white  ">{author}</p>
+        <p className="text-xs text-center dark:text-white ">{role}</p>
       </div>
     </div>
   );

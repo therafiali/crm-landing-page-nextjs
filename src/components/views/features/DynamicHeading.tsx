@@ -12,10 +12,10 @@ const DynamicHeading = ({
       <div className="flex gap-x-5 items-start ">
         <div>
           <h2 className=" h-full text-3xl font-bold tracking-tight first:mt-0">
-            <span className="text-Base-400">{heading1} </span>{" "}
-            <span className="text-Base-100">{heading2}</span>
+            <span className="text-Base-400  dark:text-black">{heading1} </span>{" "}
+            <span className="text-Base-100  dark:text-black">{heading2}</span>
           </h2>
-          <p className="leading-7 [&:not(:first-child)]:mt-6 max-w-sm text-sm text-Base-200">
+          <p className="leading-7 [&:not(:first-child)]:mt-6 max-w-sm text-sm text-Base-200  dark:text-black">
             {description}
           </p>
         </div>

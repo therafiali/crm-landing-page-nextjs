@@ -12,7 +12,7 @@ const ValueContainer = () => {
     {
       title: "Refine",
       description:
-        "Use Attio's intuitive UI and ultra-customizable blocks to craft your ideal workflows.",
+        "Use zara's intuitive UI and ultra-customizable blocks to craft your ideal workflows.",
       iconKey: "Sparkles", // Represents the "Refine" or customization icon
     },
     {

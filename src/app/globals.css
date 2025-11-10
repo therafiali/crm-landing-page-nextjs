@@ -35,7 +35,23 @@
   :root {
     --background: var(--color-Base-600);
     --foreground: var(--color-Base-100);
+    --color-primary-background: var(--color-Base-600);
+    --color-primary-foreground: var(--color-Base-100);
+    --color-subtle-stroke: var(--color-Base-400);
+    --color-tertiary-foreground: var(--color-Base-300);
+    --color-banner-background: var(--color-Dark-500);
   }
+}
+
+/* Manual dark mode class support */
+.dark {
+  --background: var(--color-Base-600);
+  --foreground: var(--color-Base-100);
+  --color-primary-background: var(--color-Base-600);
+  --color-primary-foreground: var(--color-Base-100);
+  --color-subtle-stroke: var(--color-Base-400);
+  --color-tertiary-foreground: var(--color-Base-300);
+  --color-banner-background: var(--color-Dark-500);
 }
 
 /* =========================
@@ -108,6 +124,37 @@ body {
   );
 }
 
+@media (prefers-color-scheme: dark) {
+  .mask-corners {
+    mask-image: radial-gradient(circle at center, black 80%, transparent 100%);
+    -webkit-mask-image: radial-gradient(
+      circle at center,
+      black 80%,
+      transparent 100%
+    );
+  }
+}
+
+.dark .mask-corners {
+  mask-image: radial-gradient(circle at center, black 80%, transparent 100%);
+  -webkit-mask-image: radial-gradient(
+    circle at center,
+    black 80%,
+    transparent 100%
+  );
+}
+
 .text-caption-foreground {
   color: #2e3238;
+}
+
+/* Dark mode override for caption */
+@media (prefers-color-scheme: dark) {
+  .text-caption-foreground {
+    color: #d3d5d9;
+  }
+}
+
+.dark .text-caption-foreground {
+  color: #d3d5d9;
 }

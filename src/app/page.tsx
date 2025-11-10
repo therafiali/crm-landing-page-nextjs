@@ -10,7 +10,7 @@ import WorkFlow from "@/components/views/workflow/WorkFlow";
 
 export default function Home() {
   return (
-    <section className="">
+    <section className="text-primary-foreground dark:text-primary-background">
       <HeroSection />
       <ProvenIcons />
       <ValueMainComponent />

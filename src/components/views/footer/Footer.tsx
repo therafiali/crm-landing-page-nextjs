@@ -1,4 +1,6 @@
-import React from "react";
+import Image from "next/image";
+import Link from "next/link";
+import Logo from "@/assets/icons/Logo-footer.png";
 
 const Footer = () => {
   return (
@@ -16,60 +18,19 @@ const Footer = () => {
       <div className="container flex-1">
         <div className="grid grid-cols-12 gap-y-12 px-px pt-20 pb-12">
           <div className="col-[1/2] max-lg:col-[1/3] max-md:col-[1/4] max-xs:col-[1/5]">
-            <a
-              className="-m-1.5 inline-block w-[calc(100%+12px)] rounded-lg p-1.5"
-              href="/"
-            >
-              <svg
-                width={103}
-                height={26}
-                viewBox="0 0 103 26"
-                fill="none"
-                className="w-full text-primary-background dark:text-white-200"
-              >
-                <path
-                  d="M84.2267 1.03809H79.9922V5.27257H84.2267V1.03809Z"
-                  fill="currentColor"
-                />
-                <path
-                  fillRule="evenodd"
-                  clipRule="evenodd"
-                  d="M67.7423 11.9094H64.0236V18.7905C64.0236 19.364 64.1661 19.7836 64.4529 20.0473C64.7396 20.3129 65.1592 20.4669 65.7097 20.5112C66.2602 20.5324 66.9454 20.5227 67.7615 20.4785V24.3492C64.8725 24.6802 62.811 24.4146 61.5753 23.5562C60.3627 22.6746 59.7564 21.0867 59.7564 18.7924V11.9113H56.8789V7.80774H59.7564V4.46635L64.0236 3.17676V7.80967H70.6198V4.46828L74.887 3.17868V7.81159H78.6249V11.9152H74.887V18.7962C74.887 19.3698 75.0294 19.7894 75.3162 20.0531C75.603 20.3187 76.0226 20.4727 76.5731 20.517C77.1236 20.5381 77.8088 20.5285 78.623 20.4842V24.3549C75.7339 24.686 73.6725 24.4204 72.4368 23.5619C71.2242 22.6804 70.6179 21.0925 70.6179 18.7981V11.9171H67.7404L67.7423 11.9094Z"
-                  fill="currentColor"
-                />
-                <path
-                  d="M84.2477 7.80371H79.9805V24.3471H84.2477V7.80371Z"
-                  fill="currentColor"
-                />
-                <path
-                  fillRule="evenodd"
-                  clipRule="evenodd"
-                  d="M94.3015 7.375C89.4973 7.375 85.6016 11.2707 85.6016 16.0769C85.6016 20.883 89.4973 24.7787 94.3015 24.7787C99.1057 24.7787 103.001 20.883 103.001 16.0769C103.001 11.2707 99.1076 7.375 94.3015 7.375V7.375ZM94.2861 20.6771C91.7377 20.6771 89.6705 18.6099 89.6705 16.0615C89.6705 13.5131 91.7377 11.4459 94.2861 11.4459C96.8345 11.4459 98.8998 13.5111 98.8998 16.0615C98.8998 18.6118 96.8345 20.6771 94.2861 20.6771V20.6771Z"
-                  fill="currentColor"
-                />
-                <path
-                  fillRule="evenodd"
-                  clipRule="evenodd"
-                  d="M51.2865 7.7715V8.68961C49.9526 7.85812 48.3782 7.375 46.6902 7.375C41.886 7.375 37.9902 11.2707 37.9902 16.0769C37.9902 20.883 41.886 24.7787 46.6902 24.7787C48.3782 24.7787 49.9526 24.2975 51.2865 23.4641V24.3822H55.521V7.7715H51.2865ZM46.6748 20.6771C44.1264 20.6771 42.0592 18.6099 42.0592 16.0615C42.0592 13.5131 44.1264 11.4459 46.6748 11.4459C49.2232 11.4459 51.2461 13.4707 51.2865 15.9845V16.1365C51.2461 18.6503 49.1981 20.6751 46.6748 20.6751V20.6771Z"
-                  fill="currentColor"
-                />
-                <path
-                  d="M30.6468 17.7823L28.0599 13.6422C28.0599 13.6422 28.0503 13.6248 28.0445 13.6172L27.8405 13.2919C27.4555 12.674 26.7895 12.3045 26.062 12.3025L21.8949 12.2891L21.6042 12.7549L16.6249 20.7234L16.3496 21.1642L18.4361 24.4978C18.821 25.1176 19.487 25.4872 20.2203 25.4872H26.06C26.7799 25.4872 27.4613 25.108 27.8424 24.4998L28.0483 24.1706C28.0483 24.1706 28.056 24.161 28.058 24.1572L30.6487 20.0112C31.0741 19.3337 31.0741 18.4579 30.6487 17.7823H30.6468ZM29.8576 19.5166L27.2669 23.6625C27.2553 23.6817 27.2419 23.6971 27.2303 23.7125C27.1398 23.8146 27.0224 23.828 26.9705 23.828C26.9108 23.828 26.7645 23.8107 26.6702 23.6606L24.0795 19.5146C24.0506 19.4684 24.0256 19.4203 24.0025 19.3683C23.9794 19.3183 23.9621 19.2683 23.9467 19.2163C23.8889 19.0084 23.8889 18.7851 23.9467 18.5773C23.9755 18.4753 24.0198 18.3732 24.0775 18.2809L26.6644 14.1388C26.6644 14.1388 26.6683 14.133 26.6702 14.1291C26.7318 14.0367 26.8088 13.9944 26.8762 13.9809C26.9031 13.9732 26.9262 13.9713 26.9454 13.9675C26.9551 13.9675 26.9647 13.9675 26.9743 13.9675C27.034 13.9675 27.1822 13.9867 27.2746 14.1368L29.8615 18.277C30.0982 18.6543 30.0982 19.1393 29.8615 19.5166H29.8576Z"
-                  fill="currentColor"
-                />
-                <path
-                  d="M22.9913 7.7644C23.4148 7.08496 23.4148 6.21112 22.9913 5.53553L20.4044 1.39536L20.1889 1.04697C19.802 0.429125 19.136 0.0595703 18.4046 0.0595703H12.5649C11.8354 0.0595703 11.1694 0.429125 10.7806 1.0489L0.323361 17.7847C0.113561 18.1196 0 18.5065 0 18.8992C0 19.2918 0.111636 19.6787 0.321436 20.0117L3.12582 24.5022C3.5127 25.1219 4.17866 25.4896 4.90815 25.4896H10.7479C11.4812 25.4896 12.1472 25.12 12.5321 24.5002L12.7458 24.1615C12.7458 24.1615 12.7458 24.1615 12.7458 24.1576C12.7458 24.1576 12.7496 24.1519 12.7496 24.1499L14.8342 20.8162L21.0127 10.9287L22.9875 7.76633L22.9913 7.7644ZM22.3812 6.64996C22.3812 6.86361 22.3215 7.07919 22.2002 7.26974L11.9566 23.6649C11.8643 23.8131 11.716 23.8304 11.6564 23.8304C11.5967 23.8304 11.4504 23.8131 11.3561 23.6649L8.7673 19.517C8.53248 19.1417 8.53248 18.6586 8.7673 18.2794L19.0109 1.8881C19.1033 1.73797 19.2515 1.72064 19.3112 1.72064C19.3708 1.72064 19.519 1.73797 19.6134 1.89002L22.2002 6.03019C22.3215 6.22074 22.3812 6.43632 22.3812 6.64996V6.64996Z"
-                  fill="currentColor"
-                />
-              </svg>
-            </a>
+            <Link href={"/"}>
+              <Image
+                src={Logo}
+                alt="Hero light image"
+                className="cursor-pointer rounded-3xl block "
+                width={100}
+              />
+            </Link>
           </div>
           <div className="col-[5/-1] columns-4 gap-0 max-xl:col-[4/-1] max-xl:columns-3 max-lg:col-[1/-1] max-lg:columns-2 max-xs:columns-1">
             <div className="break-inside-avoid pb-7">
               <span className="text-[#3E5967] text-sm">
-                <h2 className="py-1 text-[#464c52] text-sm">
-                  Platform
-                </h2>
+                <h2 className="py-1 text-[#464c52] text-sm">Platform</h2>
               </span>
               <ul className="flex flex-col">
                 <li>
@@ -77,7 +38,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/refer"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Refer a team
                     </span>
                     <div className="ml-1.5 rounded-[10px] bg-Blue-500 px-1.5 py-1 font-normal text-[10px] text-white leading-[7px] tracking-normal">
@@ -90,19 +51,19 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-white transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/changelog"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Changelog
                     </span>
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://chrome.google.com/webstore/detail/attio/legacbojjmajoedfolbjlekjjkepadph/"
+                    href="https://chrome.google.com/webstore/detail/zara/legacbojjmajoedfolbjlekjjkepadph/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Gmail extension
                     </span>
                     <svg
@@ -124,12 +85,12 @@ const Footer = () => {
                 </li>
                 <li>
                   <a
-                    href="https://apps.apple.com/gb/app/attio/id1511545395"
+                    href="https://apps.apple.com/gb/app/zara/id1511545395"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       iOS app
                     </span>
                     <svg
@@ -151,12 +112,12 @@ const Footer = () => {
                 </li>
                 <li>
                   <a
-                    href="https://play.google.com/store/apps/details?id=com.attio&gl=GB"
+                    href="https://play.google.com/store/apps/details?id=com.zara&gl=GB"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Android app
                     </span>
                     <svg
@@ -181,7 +142,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/security"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Security
                     </span>
                   </a>
@@ -190,9 +151,7 @@ const Footer = () => {
             </div>
             <div className="break-inside-avoid pb-7">
               <span className="text-[#3E5967] text-sm">
-                <h2 className="py-1 text-[#3E5967] text-sm">
-                  Company
-                </h2>
+                <h2 className="py-1 text-[#3E5967] text-sm">Company</h2>
               </span>
               <ul className="flex flex-col">
                 <li>
@@ -200,7 +159,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/customers"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Customers
                     </span>
                   </a>
@@ -210,7 +169,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/blog"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Announcements
                     </span>
                   </a>
@@ -220,7 +179,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/engineering/blog"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Engineering blog
                     </span>
                     <div className="ml-1.5 rounded-[10px] bg-Blue-500 px-1.5 py-1 font-normal text-[10px] text-white leading-[7px] tracking-normal">
@@ -233,7 +192,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/careers"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Careers
                     </span>
                   </a>
@@ -243,7 +202,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/redefine"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Manifesto
                     </span>
                   </a>
@@ -253,7 +212,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/partners"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Become a partner
                     </span>
                   </a>
@@ -262,9 +221,7 @@ const Footer = () => {
             </div>
             <div className="break-inside-avoid pb-7">
               <span className="text-[#3E5967] text-sm">
-                <h2 className="py-1 text-[#3E5967] text-sm">
-                  Import from
-                </h2>
+                <h2 className="py-1 text-[#3E5967] text-sm">Import from</h2>
               </span>
               <ul className="flex flex-col">
                 <li>
@@ -272,7 +229,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/help/reference/imports-and-exports/migrate-data-from-another-crm?source=footer_salesforce"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Salesforce
                     </span>
                   </a>
@@ -282,7 +239,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/help/reference/imports-and-exports/migrate-data-from-another-crm?source=footer_hubspot"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Hubspot
                     </span>
                   </a>
@@ -292,7 +249,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/help/reference/imports-and-exports/migrate-data-from-another-crm?source=footer_pipedrive"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Pipedrive
                     </span>
                   </a>
@@ -302,7 +259,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/help/reference/imports-and-exports/migrate-data-from-another-crm?source=footer_zoho"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Zoho
                     </span>
                   </a>
@@ -310,9 +267,9 @@ const Footer = () => {
                 <li>
                   <a
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
-                    href="/help/reference/imports-and-exports/import-data-into-attio?source=footer_excel"
+                    href="/help/reference/imports-and-exports/import-data-into-zara?source=footer_excel"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Excel
                     </span>
                   </a>
@@ -320,9 +277,9 @@ const Footer = () => {
                 <li>
                   <a
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
-                    href="/help/reference/imports-and-exports/import-data-into-attio?source=footer_csv"
+                    href="/help/reference/imports-and-exports/import-data-into-zara?source=footer_csv"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       CSV
                     </span>
                   </a>
@@ -331,9 +288,7 @@ const Footer = () => {
             </div>
             <div className="break-inside-avoid pb-7">
               <span className="text-[#3E5967] text-sm">
-                <h2 className="py-1 text-[#3E5967] text-sm">
-                  Attio for
-                </h2>
+                <h2 className="py-1 text-[#3E5967] text-sm">zara for</h2>
               </span>
               <ul className="flex flex-col">
                 <li>
@@ -341,7 +296,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/solution/startup-crm"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Startups
                     </span>
                   </a>
@@ -351,7 +306,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/solution/deal-flow-management-software"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Deal flow
                     </span>
                   </a>
@@ -365,91 +320,91 @@ const Footer = () => {
               <ul className="flex flex-col">
                 <li>
                   <a
-                    href="https://attio.com/apps/gmail"
+                    href="https://zara.com/apps/gmail"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Gmail
                     </span>
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://attio.com/apps/outlook"
+                    href="https://zara.com/apps/outlook"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Outlook
                     </span>
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://attio.com/apps/segment"
+                    href="https://zara.com/apps/segment"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Segment
                     </span>
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://attio.com/apps/mailchimp"
+                    href="https://zara.com/apps/mailchimp"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Mailchimp
                     </span>
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://attio.com/apps/slack"
+                    href="https://zara.com/apps/slack"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Slack
                     </span>
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://attio.com/apps/outreach"
+                    href="https://zara.com/apps/outreach"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Outreach
                     </span>
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://attio.com/apps/mixmax"
+                    href="https://zara.com/apps/mixmax"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Mixmax
                     </span>
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://attio.com/apps/typeform"
+                    href="https://zara.com/apps/typeform"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Typeform
                     </span>
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://attio.com/apps/zapier"
+                    href="https://zara.com/apps/zapier"
                     target="_self"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Zapier
                     </span>
                   </a>
@@ -458,9 +413,7 @@ const Footer = () => {
             </div>
             <div className="break-inside-avoid pb-7">
               <span className="text-[#3E5967] text-sm">
-                <h2 className="py-1 text-[#3E5967] text-sm">
-                  Resources
-                </h2>
+                <h2 className="py-1 text-[#3E5967] text-sm">Resources</h2>
               </span>
               <ul className="flex flex-col">
                 <li>
@@ -468,7 +421,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/startups"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Startup program
                     </span>
                   </a>
@@ -478,7 +431,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/help"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Help center
                     </span>
                   </a>
@@ -488,19 +441,19 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/templates"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Automation templates
                     </span>
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://docs.attio.com/"
+                    href="https://docs.zara.com/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Developers
                     </span>
                     <svg
@@ -522,12 +475,12 @@ const Footer = () => {
                 </li>
                 <li>
                   <a
-                    href="https://status.attio.com/"
+                    href="https://status.zara.com/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       System status
                     </span>
                     <svg
@@ -552,7 +505,7 @@ const Footer = () => {
                     href="/experts"
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Hire an expert
                     </span>
                   </a>
@@ -562,7 +515,7 @@ const Footer = () => {
                     className="group -mx-1 flex w-fit items-center rounded-lg p-1 font-normal text-sm text-tertiary-foreground transition-[color] duration-150 ease-out hover:text-secondary-foreground focus-visible:text-secondary-foreground active:text-primary-foreground active:duration-50"
                     href="/download"
                   >
-                    <span className="attio-group-hover-underline group-hover:duration-150">
+                    <span className="zara-group-hover-underline group-hover:duration-150">
                       Downloads
                     </span>
                   </a>
@@ -577,7 +530,7 @@ const Footer = () => {
           <div className="flex flex-wrap items-center justify-between gap-6 px-px py-10">
             <div className="-ml-1 flex items-center gap-1">
               <a
-                href="https://linkedin.com/company/attio"
+                href="https://linkedin.com/company/zara"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex size-7 shrink-0 items-center justify-center rounded-lg text-[#3E5967] transition-colors duration-400 ease-in-out hover:text-tertiary-foreground hover:duration-150 active:text-secondary-foreground active:duration-50"
@@ -595,7 +548,7 @@ const Footer = () => {
                 </svg>
               </a>
               <a
-                href="https://twitter.com/attio"
+                href="https://twitter.com/zara"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex size-7 shrink-0 items-center justify-center rounded-lg text-[#3E5967] transition-colors duration-400 ease-in-out hover:text-tertiary-foreground hover:duration-150 active:text-secondary-foreground active:duration-50"
@@ -613,7 +566,7 @@ const Footer = () => {
                 </svg>
               </a>
               <a
-                href="https://dribbble.com/attio"
+                href="https://dribbble.com/zara"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex size-7 shrink-0 items-center justify-center rounded-lg text-[#3E5967] transition-colors duration-400 ease-in-out hover:text-tertiary-foreground hover:duration-150 active:text-secondary-foreground active:duration-50"
@@ -631,7 +584,7 @@ const Footer = () => {
                 </svg>
               </a>
               <a
-                href="https://www.youtube.com/@attioCRM"
+                href="https://www.youtube.com/@zaraCRM"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex size-7 shrink-0 items-center justify-center rounded-lg text-[#3E5967] transition-colors duration-400 ease-in-out hover:text-tertiary-foreground hover:duration-150 active:text-secondary-foreground active:duration-50"
@@ -651,7 +604,7 @@ const Footer = () => {
             </div>
             <div className="flex flex-wrap items-center gap-4 font-normal text-[#3E5967] text-xs">
               <p>
-                © {/* */}2025{/* */} Attio Ltd. All rights reserved.
+                © {/* */}2025{/* */} zara Ltd. All rights reserved.
               </p>
               <div className="flex flex-wrap items-center gap-x-6">
                 <a
@@ -667,7 +620,7 @@ const Footer = () => {
                   Privacy Policy
                 </a>
                 <a
-                  href="https://attio.com/llms.txt"
+                  href="https://zara.com/llms.txt"
                   className="-mx-1 rounded-lg p-1 transition-colors duration-400 ease-in-out hover:text-tertiary-foreground hover:duration-150 active:text-secondary-foreground active:duration-50"
                 >
                   LLMs

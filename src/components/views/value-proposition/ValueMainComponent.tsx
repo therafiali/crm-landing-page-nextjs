@@ -10,13 +10,13 @@ const ValueMainComponent = () => {
         heading1={"A CRM created"}
         heading2={"to be your own."}
         description={
-          "Tweak anything and everything to ensure Attio fits your business, not the other way around."
+          "Tweak anything and everything to ensure zara fits your business, not the other way around."
         }
       />
       <ValueContainer />
       <ValueTestimonial
         IMAGE={TESTMONIAL_IMAGE}
-        testimonial={`My team loves Attio’s reporting system because it’s so dynamic. We can splice our data in so many different ways and combinations.`}
+        testimonial={`My team loves zara’s reporting system because it’s so dynamic. We can splice our data in so many different ways and combinations.`}
         author={`DeGrasse Schrader`}
         role={"Chief of Staff, Pallet"}
       />
